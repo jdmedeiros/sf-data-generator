@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "username": "jsmith",
+      "full_name": "Dr. Jennifer Smith",
+      "department": "Neuroscience",
+      "specialty": "fMRI Research",
+      "num_dirs": 3,
+      "files_per_dir": [8, 12],
+      "file_size_mb": [5, 25]
+    },
+    {
+      "username": "mchen",
+      "full_name": "Dr. Michael Chen",
+      "department": "Molecular Biology",
+      "specialty": "Genomics",
+      "num_dirs": 4,
+      "files_per_dir": [10, 15],
+      "file_size_mb": [3, 30]
+    },
+    {
+      "username": "akumar",
+      "full_name": "Dr. Anjali Kumar",
+      "department": "Climate Science",
+      "specialty": "Atmospheric Research",
+      "num_dirs": 3,
+      "files_per_dir": [7, 10],
+      "file_size_mb": [10, 40]
+    },
+    {
+      "username": "lgarcia",
+      "full_name": "Dr. Luis Garcia",
+      "department": "Particle Physics",
+      "specialty": "High Energy Physics",
+      "num_dirs": 5,
+      "files_per_dir": [5, 8],
+      "file_size_mb": [20, 50]
+    },
+    {
+      "username": "rwilson",
+      "full_name": "Dr. Rachel Wilson",
+      "department": "Bioinformatics",
+      "specialty": "Computational Biology",
+      "num_dirs": 4,
+      "files_per_dir": [12, 18],
+      "file_size_mb": [2, 15]
+    },
+    {
+      "username": "tlee",
+      "full_name": "Dr. Thomas Lee",
+      "department": "Chemistry",
+      "specialty": "Organic Synthesis",
+      "num_dirs": 3,
+      "files_per_dir": [6, 10],
+      "file_size_mb": [4, 20]
+    },
+    {
+      "username": "sbrown",
+      "full_name": "Dr. Sarah Brown",
+      "department": "Astronomy",
+      "specialty": "Exoplanet Detection",
+      "num_dirs": 4,
+      "files_per_dir": [8, 12],
+      "file_size_mb": [15, 45]
+    },
+    {
+      "username": "pjohnson",
+      "full_name": "Dr. Peter Johnson",
+      "department": "Ecology",
+      "specialty": "Biodiversity Studies",
+      "num_dirs": 3,
+      "files_per_dir": [10, 14],
+      "file_size_mb": [5, 25]
+    },
+    {
+      "username": "dmartin",
+      "full_name": "Dr. Diana Martin",
+      "department": "Materials Science",
+      "specialty": "Nanomaterials",
+      "num_dirs": 4,
+      "files_per_dir": [7, 11],
+      "file_size_mb": [8, 35]
+    },
+    {
+      "username": "kanderson",
+      "full_name": "Dr. Kevin Anderson",
+      "department": "Psychology",
+      "specialty": "Cognitive Neuroscience",
+      "num_dirs": 3,
+      "files_per_dir": [9, 13],
+      "file_size_mb": [3, 18]
+    }
+  ]
+}

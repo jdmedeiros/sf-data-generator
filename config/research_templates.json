@@ -1,0 +1,122 @@
+{
+  "Neuroscience": {
+    "directories": ["fMRI_scans", "EEG_recordings", "behavioral_data"],
+    "file_templates": [
+      "fMRI_subject_{id}_scan_{num}.nii",
+      "EEG_recording_{date}_patient_{id}.edf",
+      "behavioral_test_results_{date}.xlsx",
+      "brain_connectivity_matrix_{id}.mat",
+      "cognitive_assessment_{date}.csv",
+      "neuroimaging_report_{num}.pdf",
+      "statistical_analysis_{date}.sav"
+    ]
+  },
+  "Molecular Biology": {
+    "directories": ["sequencing_data", "protein_analysis", "cell_cultures", "lab_results"],
+    "file_templates": [
+      "DNA_seq_sample_{id}_{date}.fastq",
+      "protein_expression_{id}.csv",
+      "gel_electrophoresis_{date}_lane_{num}.tif",
+      "PCR_amplification_{id}.xlsx",
+      "western_blot_{date}_replicate_{num}.pdf",
+      "gene_expression_matrix_{date}.csv",
+      "cell_culture_log_{date}.docx"
+    ]
+  },
+  "Climate Science": {
+    "directories": ["atmospheric_data", "ocean_measurements", "satellite_imagery"],
+    "file_templates": [
+      "CO2_levels_{date}_station_{id}.csv",
+      "temperature_anomaly_{date}.xlsx",
+      "ocean_acidification_{id}_{date}.dat",
+      "satellite_img_region_{id}_{date}.tif",
+      "climate_model_run_{num}.nc",
+      "ice_core_sample_{id}_depth_{num}m.csv",
+      "precipitation_patterns_{date}.xlsx"
+    ]
+  },
+  "Particle Physics": {
+    "directories": ["collision_events", "detector_calibration", "simulations", "beam_data", "analysis_results"],
+    "file_templates": [
+      "collision_event_{id}_run_{num}.root",
+      "detector_cal_{date}_module_{id}.csv",
+      "particle_trajectory_{id}.dat",
+      "energy_spectrum_plot_{date}.png",
+      "muon_decay_{id}_measurement_{num}.xlsx",
+      "beam_parameters_{date}_cycle_{num}.log",
+      "monte_carlo_sim_{id}.hdf5"
+    ]
+  },
+  "Bioinformatics": {
+    "directories": ["sequence_analysis", "phylogenetics", "protein_structures", "databases"],
+    "file_templates": [
+      "sequence_alignment_{id}_{date}.fasta",
+      "phylogenetic_tree_{id}.newick",
+      "protein_structure_{id}.pdb",
+      "pathway_analysis_{date}.csv",
+      "genome_assembly_{id}.fna",
+      "annotation_results_{date}.gff",
+      "blast_output_{id}_{date}.xml"
+    ]
+  },
+  "Chemistry": {
+    "directories": ["NMR_spectra", "mass_spec", "synthesis_protocols"],
+    "file_templates": [
+      "NMR_spectrum_{id}_{date}.dx",
+      "mass_spec_compound_{id}.raw",
+      "HPLC_chromatogram_{date}_run_{num}.csv",
+      "synthesis_protocol_{id}.pdf",
+      "reaction_kinetics_{date}.xlsx",
+      "IR_spectrum_{id}.jdx",
+      "crystallography_data_{id}.cif"
+    ]
+  },
+  "Astronomy": {
+    "directories": ["telescope_observations", "spectroscopy", "image_processing", "catalog_data"],
+    "file_templates": [
+      "telescope_obs_{date}_target_{id}.fits",
+      "stellar_spectrum_{id}_{date}.csv",
+      "galaxy_survey_{date}_field_{num}.fits",
+      "exoplanet_lightcurve_{id}.dat",
+      "cosmic_radiation_{date}.csv",
+      "image_stack_{id}_filter_{num}.fits",
+      "photometry_results_{date}.xlsx"
+    ]
+  },
+  "Ecology": {
+    "directories": ["field_surveys", "species_data", "habitat_analysis"],
+    "file_templates": [
+      "species_count_{date}_site_{id}.csv",
+      "biodiversity_index_{date}.xlsx",
+      "habitat_survey_{id}_{date}.pdf",
+      "population_dynamics_{id}.dat",
+      "ecosystem_analysis_{date}.csv",
+      "camera_trap_{id}_{date}.jpg",
+      "soil_samples_{date}_plot_{num}.xlsx"
+    ]
+  },
+  "Materials Science": {
+    "directories": ["XRD_analysis", "microscopy", "mechanical_testing", "thermal_analysis"],
+    "file_templates": [
+      "XRD_pattern_sample_{id}_{date}.xy",
+      "SEM_image_{id}_mag_{num}x.tif",
+      "tensile_test_{id}_{date}.csv",
+      "TGA_curve_sample_{id}.txt",
+      "crystal_structure_{id}.cif",
+      "hardness_test_{date}_specimen_{num}.xlsx",
+      "DSC_scan_{id}_{date}.csv"
+    ]
+  },
+  "Psychology": {
+    "directories": ["survey_data", "behavioral_experiments", "neuroimaging"],
+    "file_templates": [
+      "survey_responses_study_{id}_{date}.csv",
+      "reaction_time_exp_{num}_subject_{id}.xlsx",
+      "interview_transcript_{id}_{date}.docx",
+      "eye_tracking_{id}_{date}.csv",
+      "participant_demographics_{date}.xlsx",
+      "cognitive_task_{id}_trial_{num}.dat",
+      "fMRI_task_{id}_{date}.nii"
+    ]
+  }
+}
