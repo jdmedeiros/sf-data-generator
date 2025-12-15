@@ -1,6 +1,6 @@
-# University Research Data Generator
+# Dummy Data Generator
 
-Automated tool for generating realistic university research data with multiple users, departments, and file structures.
+Automated tool for generating fake research data with multiple users, departments, and file structures.
 
 ## Features
 
